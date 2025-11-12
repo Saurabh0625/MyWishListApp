@@ -1,9 +1,7 @@
 package com.example.mywishlistapp
 
 import androidx.compose.runtime.Composable
-import androidx.navigation.NavController
 import androidx.lifecycle.viewmodel.compose.viewModel
-import androidx.navigation.NavArgument
 import androidx.navigation.NavHostController
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
